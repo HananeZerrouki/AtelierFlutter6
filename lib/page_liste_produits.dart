@@ -2,14 +2,15 @@ import 'package:flutter/material.dart';
 import 'models/produit.dart';
 import 'page_details_produit.dart';
 class ListeProduits extends StatelessWidget{
-  ListeProduits({super.key});
-  final List<Produit> produits =[
+  ListeProduits({super.key});//Cette ligne = création de la classe
+  final List<Produit> produits =[//Créer et initialiser une liste de produits »
     Produit(
       nom:"Ordinateur Portable",
       description: "Laptop puissant pour travail et gaming.",
       prix: 1200.0,),
       Produit(
         nom: "Smartphone",
+        
         description: "Telephone nouvelle generation avec triple camera.",
         prix: 900.0, ),
       Produit(
